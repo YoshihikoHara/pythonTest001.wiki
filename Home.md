@@ -1,0 +1,1 @@
+--discovery-token-ca-cert-hash sha256:5e89ad4cc680d602d4ba04f308f3fe5ecf92dce14871afe6601da1d92c382326 
