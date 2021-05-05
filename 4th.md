@@ -1,0 +1,1 @@
+kubeadm join 192.168.13.11:6443 --token fzgk0q.cifbsukwua38nq9z --discovery-token-ca-cert-hash sha256:33d2d5984034a15bf116bd8e128824c6bf3891a24c2c24a4dd6f4e263414bca2
