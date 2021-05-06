@@ -1,4 +1,5 @@
 git clone https://github.com/zalando/postgres-operator.git
+
 cd postgres-operator
 
 kubectl create namespace postgres
