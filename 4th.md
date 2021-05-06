@@ -16,3 +16,8 @@ https://docs.oracle.com/cd/F33069_01/orchestration/kubectl-delete.html
 2019年版・Kubernetesクラスタ構築入門
 マスターノードで「kubeadm token create --print-join-command」コマンドを実行するとトークンが再生成されて表示される。
 https://knowledge.sakura.ad.jp/20955/
+
+Cluster manifest reference
+「Volume properties」
+https://github.com/zalando/postgres-operator/blob/master/docs/reference/cluster_manifest.md
+
