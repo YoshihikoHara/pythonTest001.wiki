@@ -17,6 +17,16 @@ https://docs.oracle.com/cd/F33069_01/orchestration/kubectl-delete.html
 マスターノードで「kubeadm token create --print-join-command」コマンドを実行するとトークンが再生成されて表示される。
 https://knowledge.sakura.ad.jp/20955/
 
+コンテナ初心者がKubernetesによるNFSボリュームマウントができるようになるまで
+https://qiita.com/kurage0807/items/6905d899b025dd2353f3
+
+k8s永続化ボリューム StorageClass, PersistentVolume, PersistentVolumeClaimまとめ
+https://qiita.com/murata-tomohide/items/ed98374ff19d8b0d9c57
+
+Kubernetesでローカルストレージを有効活用しよう
+https://blog.cybozu.io/entry/2019/11/08/090000
+
+
 Kubernetes のデータ永続化が複雑でよくわからないから調べた
 https://qiita.com/aki_55p/items/c802a647c59eda43ce4d
 
