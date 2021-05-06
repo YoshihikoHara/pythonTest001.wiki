@@ -7,11 +7,15 @@ kubectl create namespace postgres
 kubectl create -f manifests/configmap.yaml -n postgres
 
 * 以下の各ファイルのnamespaceを"default"から"postgres"に変更
+
 　・manifests/operator-service-account-rbac.yaml
+
 　・ui/manifests/ui-service-account-rbac.yaml
+
 　・ui/manifests/deployment.yaml
 　
 * ui/manifests/service.yamlのtypeを"LoadBalancer"に変更する
+
 　・ui/manifests/service.yaml
 　
 * ui/manifests/deployment.yamlのTARGET_NAMESPACE に "*" を指定する
