@@ -1,1 +1,18 @@
-kubeadm join 192.168.13.11:6443 --token fzgk0q.cifbsukwua38nq9z --discovery-token-ca-cert-hash sha256:33d2d5984034a15bf116bd8e128824c6bf3891a24c2c24a4dd6f4e263414bca2
+Ubuntu 20.04 LTS に kubernetesを構築(docker.io)
+https://qiita.com/nnagashima/items/d7deb00d086b6e276eea
+
+Zalando ~ installation ~
+https://ryo-xjsbx.hatenablog.com/entry/zalando-postgres
+
+Zalando Postgres Operatorの紹介
+https://www.sraoss.co.jp/tech-blog/pgsql/zalando-postgres-operator/
+
+Zalando Postgres Operator を試してみた
+https://nnstt1.hatenablog.com/entry/2021/01/22/070000#Web-UI
+
+2.3.5 サービスまたはデプロイメントの削除
+https://docs.oracle.com/cd/F33069_01/orchestration/kubectl-delete.html
+
+2019年版・Kubernetesクラスタ構築入門
+マスターノードで「kubeadm token create --print-join-command」コマンドを実行するとトークンが再生成されて表示される。
+https://knowledge.sakura.ad.jp/20955/
