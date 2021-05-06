@@ -19,6 +19,7 @@ kubectl create -f manifests/configmap.yaml -n postgres
 　・ui/manifests/service.yaml
 　
 * ui/manifests/deployment.yamlのTARGET_NAMESPACE に "*" を指定する
+
 　
 kubectl create -f manifests/operator-service-account-rbac.yaml
 
