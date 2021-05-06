@@ -17,6 +17,10 @@ https://docs.oracle.com/cd/F33069_01/orchestration/kubectl-delete.html
 マスターノードで「kubeadm token create --print-join-command」コマンドを実行するとトークンが再生成されて表示される。
 https://knowledge.sakura.ad.jp/20955/
 
+Kubernetes のデータ永続化が複雑でよくわからないから調べた
+https://qiita.com/aki_55p/items/c802a647c59eda43ce4d
+
+
 Cluster manifest reference
 「Volume properties」
 https://github.com/zalando/postgres-operator/blob/master/docs/reference/cluster_manifest.md
