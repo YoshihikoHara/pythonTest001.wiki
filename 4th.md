@@ -21,3 +21,5 @@ Cluster manifest reference
 「Volume properties」
 https://github.com/zalando/postgres-operator/blob/master/docs/reference/cluster_manifest.md
 
+Storage Classes
+https://kubernetes.io/docs/concepts/storage/storage-classes/
