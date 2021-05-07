@@ -1,6 +1,9 @@
 Ubuntu 20.04 LTS に kubernetesを構築(docker.io)
 https://qiita.com/nnagashima/items/d7deb00d086b6e276eea
 
+Kubernetes Operator とは
+https://www.redhat.com/ja/topics/containers/what-is-a-kubernetes-operator
+
 Zalando ~ installation ~
 https://ryo-xjsbx.hatenablog.com/entry/zalando-postgres
 
@@ -37,3 +40,7 @@ https://github.com/zalando/postgres-operator/blob/master/docs/reference/cluster_
 
 Storage Classes
 https://kubernetes.io/docs/concepts/storage/storage-classes/
+
+Pgpool-II 4.2.2 文書
+8.5. Kubernetesの設定例
+https://www.pgpool.net/docs/latest/ja/html/example-kubernetes.html
