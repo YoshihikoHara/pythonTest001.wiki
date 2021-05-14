@@ -44,3 +44,7 @@ https://kubernetes.io/docs/concepts/storage/storage-classes/
 Pgpool-II 4.2.2 文書
 8.5. Kubernetesの設定例
 https://www.pgpool.net/docs/latest/ja/html/example-kubernetes.html
+
+PostgreSQLのマスタ判断
+http://tyawan080.hatenablog.com/entry/2014/05/12/234226
+※ psql -h localhost  -c  "SELECT pg_is_in_recovery();"の結果が f か t か
